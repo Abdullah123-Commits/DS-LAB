@@ -137,6 +137,8 @@ int main () {
     s1.Display();
     s1.addCustomerToSingly(name3, id3, vip);
     s1.Display();
+    s1.deleteCustomerFromSingly(id3);
+    s1.Display();
     return 0;
 }
 // ======================================================================================================//
